@@ -1,0 +1,9 @@
+/* Utilities: small one-purpose tweaks. Loaded last so they win over earlier rules. */
+
+.lead.lead-tight{margin-top:-.8rem}
+.sub.sub-tight{margin-bottom:1rem}
+.muted{color:var(--mute)}
+.btn.btn-top{margin-top:.8rem}
+.card p.card-cta{margin-top:1rem}
+.grid.grid-spaced{margin-top:1.5rem}
+.foot-brand{color:var(--ink)}
